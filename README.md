@@ -1,12 +1,18 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A16,50:123D32,100:20A477&height=190&section=header&text=ANYA%20GUPTA&fontSize=48&fontColor=E7FFF3&fontAlignY=38&desc=Building%20ideas%20into%20reality&descAlignY=58&descSize=17" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=63E6AD&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Anya+%F0%9F%91%8B;CSE+Student+%7C+Developer+in+Progress;Turning+ideas+into+projects;Learning.+Building.+Repeating." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=66E6B0&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Learning+%7C+Building+%7C+Experimenting" />
+<br/>
+
+<code>~/anya0503 $ whoami</code>
+
+<br/><br/>
+
+<em>Curious mind. Creative builds. Continuous growth.</em>
 
 </div>
 
+---
 ---
 
 ## ✦ ABOUT ME
