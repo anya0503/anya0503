@@ -1,77 +1,118 @@
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=63E6AD&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Anya+%F0%9F%91%8B;CSE+Student+%7C+Developer+in+Progress;Turning+ideas+into+projects;Learning.+Building.+Repeating." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=2800&pause=900&color=63E6AD&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Anya+Gupta+%F0%9F%91%8B;CSE+Student+%7C+Aspiring+Developer;I+love+building+things+with+code;Learning.+Building.+Growing." />
 
 <br/>
 
-<code>~/anya0503 $ whoami</code>
+<code>anya0503@github:~$ whoami</code>
 
 <br/><br/>
 
 <em>Curious mind. Creative builds. Continuous growth.</em>
 
+<br/><br/>
+
+<a href="https://github.com/anya0503">
+<img src="https://img.shields.io/badge/GitHub-101A17?style=for-the-badge&logo=github&logoColor=63E6AD"/>
+</a>
+<a href="https://anya0503.github.io/SplitEase/">
+<img src="https://img.shields.io/badge/Live_Project-SplitEase-123D32?style=for-the-badge&logo=googlechrome&logoColor=63E6AD"/>
+</a>
+
 </div>
 
 ---
+
+## 🟢 `$ whoami`
+
+Hey! I'm **Anya**, a Computer Science Engineering student at Banasthali Vidyapith.
+
+I'm interested in software development, creative problem-solving and building useful digital experiences.
+
+- 🎓 B.Tech Computer Science & Engineering
+- 💻 Exploring web development and software engineering
+- 🎨 Interested in UI/UX and creative interfaces
+- 🚀 Learning through projects, experimentation and hackathons
+
 ---
 
-## ✦ ABOUT ME
+## ⚡ `$ tech_stack`
 
-```yaml
-name: Anya Gupta
-education: B.Tech CSE @ Banasthali Vidyapith
-interests:
-  - Software Development
-  - Web Development
-  - UI/UX Design
-  - Creative Problem Solving
-currently_learning:
-  - JavaScript
-  - C++
-  - Data Structures & Algorithms
-```
+<div align="center">
 
-I'm a CSE student who enjoys turning ideas into interactive projects. I believe in learning by building, experimenting with new technologies, and improving with every project.
+**Languages & Web Development**
 
-## ✦ WHAT I'M BUILDING
+<img src="https://skillicons.dev/icons?i=html,css,js,cpp&theme=dark" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+</div>
+
+---
+
+## 🚀 `$ featured_project`
+
+<div align="center">
+
+### SPLITEASE
+
+<img src="https://img.shields.io/badge/PROJECT-01-123D32?style=for-the-badge&labelColor=071A16"/>
+
+**A colourful expense-sharing web application.**
+
+</div>
+
+Built using HTML, CSS and JavaScript.
+
+- Add and manage shared expenses.
+- Split expenses between participants.
+- Track individual balances.
+- Save information using browser storage.
+- Explore an interactive, user-friendly interface.
 
 <div align="center">
 
 <a href="https://anya0503.github.io/SplitEase/">
-  <img src="https://img.shields.io/badge/SplitEase-Explore%20Project-123D32?style=for-the-badge&logo=github&logoColor=66E6B0" />
+<img src="https://img.shields.io/badge/VIEW_LIVE_DEMO-63E6AD?style=for-the-badge&labelColor=071A16"/>
+</a>
+
+<a href="https://github.com/anya0503/SplitEase">
+<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-63E6AD?style=for-the-badge&labelColor=071A16"/>
 </a>
 
 </div>
 
-**SplitEase** — An expense-sharing web application built using HTML, CSS and JavaScript.
+---
 
-- Manage shared expenses
-- Split costs between participants
-- Track individual balances
-- Interactive, colourful interface
+## 🌱 `$ currently_learning`
 
-## ✦ TECH STACK
+```text
+[01] JavaScript
+[02] C++
+[03] Data Structures & Algorithms
+[04] UI/UX Design
+[05] Frontend Development
+```
+
+---
+
+## 🏆 `$ achievements`
+
+- HackIndia — Verified Portfolio Skill Certificate
+- Participated in Aether and Hack On Line hackathons.
+
+---
+
+## 📊 `$ github_activity`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,cpp,git,github,vscode&theme=dark" />
+<img src="https://github-readme-stats.vercel.app/api?username=anya0503&show_icons=true&hide_border=true&bg_color=071A16&title_color=63E6AD&icon_color=63E6AD&text_color=E7FFF3" width="90%"/>
 
-</div>
-
-## ✦ CURRENTLY EXPLORING
-
-- Frontend Development
-- UI/UX and interface design
-- C++ and problem solving
-- Hackathons and collaborative building
-
-## ✦ GITHUB
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=anya0503&show_icons=true&theme=merko&hide_border=true&bg_color=071A16&title_color=66E6B0&icon_color=66E6B0&text_color=E7FFF3" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anya0503&layout=compact&theme=merko&hide_border=true&bg_color=071A16&title_color=66E6B0&text_color=E7FFF3" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anya0503&layout=compact&hide_border=true&bg_color=071A16&title_color=63E6AD&text_color=E7FFF3" width="90%"/>
 
 </div>
 
@@ -79,17 +120,13 @@ I'm a CSE student who enjoys turning ideas into interactive projects. I believe 
 
 <div align="center">
 
-### ✦ LET'S CONNECT
+### `while(alive) { keep_building(); }`
 
-<a href="https://github.com/anya0503">
-  <img src="https://img.shields.io/badge/GitHub-071A16?style=for-the-badge&logo=github&logoColor=66E6B0" />
-</a>
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-071A16?style=for-the-badge&logo=linkedin&logoColor=66E6B0" />
-</a>
+<em>Building ideas into reality, one project at a time.</em>
 
-<br/>
+<br/><br/>
 
-<sub>Learning something new. Building something meaningful. ✦</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:20A477,100:071A16&height=100&section=footer" width="100%"/>
 
 </div>
+
